@@ -3,6 +3,8 @@ Witajcie w miejscu, w którym spróbujemy stworzyć słownik niezrozumiałych po
 
 # Słownik pojęć
 
+build in progress...
+
 # FAQ
 
 ### Jak usunąć repozytorium z GitHuba?
