@@ -1,7 +1,7 @@
-# słowo kluczowe w c++
+### słowo kluczowe w c++
 są to słowa zarezerwowane dla języka C++, których nie można używać w celach do jakich nie są przeznaczone np. nazwy zmiennych. Słowa te w DevC++ są pogrubione, są to: int, new, delete itp. 
 
-# inkrementacja
+### inkrementacja
 jest to zwiększenie zmiennej o 1. W C++ występuje operator inkrementacji:
 int a = 0;
 a = a + 1; // inkrementacja
@@ -9,7 +9,7 @@ a++; // inkrementacja z użycie operatora inkrementacji (równoważne a = a +1)
 a+=1; // równoważne a = a + 1;
 ++a; // równoważne a++, ale nie zawsze tak samo działa np. w tablicach
 
-# dekrementacja
+### dekrementacja
 jest to zmniejszenie zmiennej o 1. W C++ występuje operator dekrementacji:
 int a = 3;
 a = a - 1;
@@ -18,7 +18,7 @@ a-=1;
 --a;
 // wszystkie są równoważne
 
-# operatory matematyczne
+### operatory matematyczne
 Podstawowe:
 + // dodawanie np. a + 1
 - // odejmowanie np. a - 1
@@ -37,7 +37,7 @@ i wiele innych, które opisane są w http://www.cplusplus.com/reference/cmath/
 
 Kolejność wykonywania działań jest taka sama jak w uczyłeś się w szkole ;)
 
-# operatory porównania
+### operatory porównania
 < // mniejsze
 > // większe
 == // równe
@@ -45,16 +45,16 @@ Kolejność wykonywania działań jest taka sama jak w uczyłeś się w szkole ;
 <= // mniejsze lub równe
 >= // większe lub równe
 
-# operatory logiczne
+### operatory logiczne
 ! // negacja
 || // alternatywa - lub
 && // koniunkcja - i
 
-# void
+### void
 
 typ, który mówi, że funkcja nam nic nie zwraca np. void print_menu();
 
-# deklaracja funkcji
+### deklaracja funkcji
 
 posiada postać: 
 <typ> <nazwa funkcji>(<argumenty funkcji>);
@@ -77,7 +77,7 @@ int print()
 // jakiś kod
 }
 
-# plik nagłówkowy
+### plik nagłówkowy
 
 plik z rozszerzeniem *.h, w którym umieszczamy np. deklaracje funkcji ale również
 #define
@@ -85,7 +85,7 @@ plik z rozszerzeniem *.h, w którym umieszczamy np. deklaracje funkcji ale równ
 using namespace std;
 oraz klasy
 
-# wskaźnik / adres
+### wskaźnik / adres
 
 jest to "identyfikator" zmiennej - adres zmiennej w pamięci
 zapisujemy go jako "*" np. int* a = NULL; // NULL to wskaźnik pusty
