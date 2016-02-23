@@ -25,6 +25,7 @@ Podstawowe:
 * // mnożenie np. a * 2
 / // dzielenie np. a / 2
 % // reszta z dzielenia np. a % 2
+
 Z biblioteki cmath:
 pow // potęgowanie pow(2,3) - 2 do potęgi 3
 sqrt // pierwiastkowanie sqrt(3) - pierwiastek kwadratowy z 3
