@@ -80,9 +80,7 @@ int print()
 
 ### plik nagłówkowy
 
-plik z rozszerzeniem *.h, w którym umieszczamy np. deklaracje funkcji ale również
-#define
-#include
+plik z rozszerzeniem *.h, w którym umieszczamy np. deklaracje funkcji ale również #define #include
 using namespace std;
 oraz klasy
 
