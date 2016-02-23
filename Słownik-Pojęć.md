@@ -100,4 +100,43 @@ int f = *(e); // f będzie równe 10
 możemy inkrementować, dekrementować wskaźniki np. jeśli są to wskaźniki na tablicę, jeśli nie to zwykle
 będziemy mieli access violation lub segmentation fault
 
+### referencja
 
+oznaczana jako &. słusznie możecie przypuszczać, że ma coś wspólnego z adresem, który oznaczamy podobnie!
+wykorzystujemy zwykle w funkcjach/metodach jeśli chcemy przekazać jakąś zmienną do funkcji w taki sposób aby
+NIE kopiować tej zmiennej!
+Domyślnie przekazując zmienną do funkcji czyli np.
+int print(int number)
+....
+int a = 3;
+print(a)
+program kopiuje pamięć potrzebną do przechowywania zmiennej "a". dzięki temu nawet jeśli wewnątrz funkcji
+print napiszemy
+int print(int number)
+{
+number++;
+}
+a potem wywołamy
+a = 0;
+cout << a << endl;
+print(a);
+cout << a << endl;
+
+to otrzymamy na ekranie
+0
+0
+
+natomiast gdyby użyć REFERENCJI wtedy pozbywamy się kopiowania!
+a więc:
+int print(int & number)
+{
+number++;
+}
+a = 0;
+cout << a << endl;
+print(a);
+cout << a << endl;
+
+da w rezultacie na ekranie:
+0
+1
