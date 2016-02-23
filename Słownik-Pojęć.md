@@ -20,36 +20,36 @@ a-=1;
 
 ### operatory matematyczne
 Podstawowe:
-+ // dodawanie np. a + 1
-- // odejmowanie np. a - 1
-* // mnożenie np. a * 2
-/ // dzielenie np. a / 2
-% // reszta z dzielenia np. a % 2
+- + // dodawanie np. a + 1
+- - // odejmowanie np. a - 1
+- * // mnożenie np. a * 2
+- / // dzielenie np. a / 2
+- % // reszta z dzielenia np. a % 2
 
 Z biblioteki cmath:
-pow // potęgowanie pow(2,3) - 2 do potęgi 3
-sqrt // pierwiastkowanie sqrt(3) - pierwiastek kwadratowy z 3
-abs // wartość bezwględna np. abs(-2)
-cos // cosinus z kąta w radianach np. #define PI 3.14
+- pow // potęgowanie pow(2,3) - 2 do potęgi 3
+- sqrt // pierwiastkowanie sqrt(3) - pierwiastek kwadratowy z 3
+- abs // wartość bezwględna np. abs(-2)
+- cos // cosinus z kąta w radianach np. #define PI 3.14
     //                                cos(60 * PI / 180);
-sin // sinus z kąta w radianach jak wyżej
-log // logarytm naturalny
+- sin // sinus z kąta w radianach jak wyżej
+- log // logarytm naturalny
 i wiele innych, które opisane są w http://www.cplusplus.com/reference/cmath/
 
 Kolejność wykonywania działań jest taka sama jak w uczyłeś się w szkole ;)
 
 ### operatory porównania
-< // mniejsze
-> // większe
-== // równe
-!= // różne
-<= // mniejsze lub równe
->= // większe lub równe
+- < // mniejsze
+- > // większe
+- == // równe
+- != // różne
+- <= // mniejsze lub równe
+- >= // większe lub równe
 
 ### operatory logiczne
-! // negacja
-|| // alternatywa - lub
-&& // koniunkcja - i
+- ! // negacja
+- || // alternatywa - lub
+- && // koniunkcja - i
 
 ### void
 
