@@ -87,7 +87,7 @@ oraz klasy
 ### wskaźnik / adres
 
 jest to "identyfikator" zmiennej - adres zmiennej w pamięci
-zapisujemy go jako "*" np. int* a = NULL; // NULL to wskaźnik pusty
+zapisujemy go jako * np. int* a = NULL; // NULL to wskaźnik pusty
 możemy pobrać adres zmiennej i przypisać go do wskaźnika np.:
 int b = 0;
 int* c = &b; // & - dzięki temu pobieramy adres
