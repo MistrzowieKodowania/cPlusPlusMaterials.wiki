@@ -58,10 +58,10 @@ typ, który mówi, że funkcja nam nic nie zwraca np. void print_menu();
 ### deklaracja funkcji
 
 posiada postać: 
-<typ> <nazwa funkcji>(<argumenty funkcji>);
-gdzie <typ> jest dowolnym typem lub void
-<nazwa funkcji> to dowolna nazwa
-<argumenty funkcji> to lista argumentów postaci: <typ> <nazwa zmiennej>
+typ nazwa funkcji(argumenty funkcji);
+gdzie typ jest dowolnym typem lub void
+nazwa funkcji to dowolna nazwa
+argumenty funkcji to lista argumentów postaci: typ nazwa zmiennej
 funkcja nie musi posiadać argumentów.
 
 Funkcje deklarujemy aby były widoczne w funkcjach, które zakodowaliśmy przed np.
