@@ -5,9 +5,9 @@ są to słowa zarezerwowane dla języka C++, których nie można używać w cela
 jest to zwiększenie zmiennej o 1. W C++ występuje operator inkrementacji:
 int a = 0;
 a = a + 1; // inkrementacja
-a++; // inkrementacja z użycie operatora inkrementacji (równoważne a = a +1)
+a++; // inkrementacja z użycie operatora inkrementacji (równoważne a = a +1) - postinkrementacja
 a+=1; // równoważne a = a + 1;
-++a; // równoważne a++, ale nie zawsze tak samo działa np. w tablicach
+++a; // równoważne a++, ale nie zawsze tak samo działa np. w tablicach - preinkrementacja
 
 ### dekrementacja
 jest to zmniejszenie zmiennej o 1. W C++ występuje operator dekrementacji:
